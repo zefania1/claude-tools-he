@@ -38,5 +38,6 @@
 | lemo-opuscar | אנימציה בעשרה סגנונות | [lemo-opuscar.md](lemo-opuscar.md) |
 | Hallmark | סקיל לקלוד קוד: בונה אתר ותופס בו סימני AI | [hallmark-design-skill.md](hallmark-design-skill.md) |
 | CleanYourTV | פרומפט לקלוד קוד: מנקה את מסך הבית בטלוויזיית אנדרואיד | [cleanyourtv.md](cleanyourtv.md) |
+| Arena Seat Picker | פרומפטים ל-Claude Code: אתר כרטיסים עם אולם בתלת-ממד ומבט מהכיסא | [arena-seat-picker.md](arena-seat-picker.md) |
 
 נתקעתם? כתבו לי בהודעה פרטית באינסטגרם [@barzefania](https://instagram.com/barzefania).
