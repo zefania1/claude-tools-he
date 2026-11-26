@@ -39,5 +39,6 @@
 | Hallmark | סקיל לקלוד קוד: בונה אתר ותופס בו סימני AI | [hallmark-design-skill.md](hallmark-design-skill.md) |
 | CleanYourTV | פרומפט לקלוד קוד: מנקה את מסך הבית בטלוויזיית אנדרואיד | [cleanyourtv.md](cleanyourtv.md) |
 | Arena Seat Picker | פרומפטים ל-Claude Code: אתר כרטיסים עם אולם בתלת-ממד ומבט מהכיסא | [arena-seat-picker.md](arena-seat-picker.md) |
+| sketch-to-3d | סקיצת מרקר של מודל תלת-ממד, כסרטון ובאתר | [sketch-to-3d.md](sketch-to-3d.md) |
 
 נתקעתם? כתבו לי בהודעה פרטית באינסטגרם [@barzefania](https://instagram.com/barzefania).
