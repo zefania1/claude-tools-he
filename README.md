@@ -40,5 +40,6 @@
 | CleanYourTV | פרומפט לקלוד קוד: מנקה את מסך הבית בטלוויזיית אנדרואיד | [cleanyourtv.md](cleanyourtv.md) |
 | Arena Seat Picker | פרומפטים ל-Claude Code: אתר כרטיסים עם אולם בתלת-ממד ומבט מהכיסא | [arena-seat-picker.md](arena-seat-picker.md) |
 | sketch-to-3d | סקיצת מרקר של מודל תלת-ממד, כסרטון ובאתר | [sketch-to-3d.md](sketch-to-3d.md) |
+| Reanimate | סקיל ל-Claude Code: מעתיק אנימציה מאתר או מסרטון ובונה אותה מחדש בקוד | [reanimate.md](reanimate.md) |
 
 נתקעתם? כתבו לי בהודעה פרטית באינסטגרם [@barzefania](https://instagram.com/barzefania).
