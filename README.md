@@ -42,5 +42,6 @@
 | sketch-to-3d | סקיצת מרקר של מודל תלת-ממד, כסרטון ובאתר | [sketch-to-3d.md](sketch-to-3d.md) |
 | Reanimate | סקיל ל-Claude Code: מעתיק אנימציה מאתר או מסרטון ובונה אותה מחדש בקוד | [reanimate.md](reanimate.md) |
 | Floor plan to 3D house | בית תלת-ממדי שהולכים בו, מתוכנית דירה שטוחה | [floor-plan-3d-house.md](floor-plan-3d-house.md) |
+| Claude Code Setup | המלצות התקנה לפרויקט שלך, מהפלאגין הרשמי של Anthropic | [claude-code-setup.md](claude-code-setup.md) |
 
 נתקעתם? כתבו לי בהודעה פרטית באינסטגרם [@barzefania](https://instagram.com/barzefania).
