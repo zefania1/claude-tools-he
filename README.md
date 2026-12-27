@@ -45,5 +45,6 @@
 | Claude Code Setup | המלצות התקנה לפרויקט שלך, מהפלאגין הרשמי של Anthropic | [claude-code-setup.md](claude-code-setup.md) |
 | OpenAEO | בדיקה על מי Claude ממליץ, ואיזה אתרים כותבים על המתחרים ולא עליכם | [openaeo.md](openaeo.md) |
 | סרטון הסבר עם Opus 5.6 | פרומפט מלא לסרטון הסבר קצר בקוד, עם התיקונים שעשינו בדרך | [explainer-video-opus-5-6.md](explainer-video-opus-5-6.md) |
+| Visualize · Sprite Stacking · Scrolltide · Antialgorithm | ארבעה סקילים ל-Claude: מה כל אחד נותן, מה צריך, ואיך מתקינים | [four-claude-skills.md](four-claude-skills.md) |
 
 נתקעתם? כתבו לי בהודעה פרטית באינסטגרם [@barzefania](https://instagram.com/barzefania).
