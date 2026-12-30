@@ -47,5 +47,6 @@
 | סרטון הסבר עם Opus 5.6 | פרומפט מלא לסרטון הסבר קצר בקוד, עם התיקונים שעשינו בדרך | [explainer-video-opus-5-6.md](explainer-video-opus-5-6.md) |
 | Visualize · Sprite Stacking · Scrolltide · Antialgorithm | ארבעה סקילים ל-Claude: מה כל אחד נותן, מה צריך, ואיך מתקינים | [four-claude-skills.md](four-claude-skills.md) |
 | Cinetic | סקיל לקלוד שבונה סרטון השקה בקוד, עם הפרומפט המדויק ומה שבדקנו | [cinetic.md](cinetic.md) |
+| Kling: מתמונה לפרסומת | איך הופכים תמונה אחת לפרסומת עם Kling, עם הפרומפט המלא להעתקה | [one-photo-ad.md](one-photo-ad.md) |
 
 נתקעתם? כתבו לי בהודעה פרטית באינסטגרם [@barzefania](https://instagram.com/barzefania).
